@@ -1,0 +1,5 @@
+{
+  "name": "VisionCraft: Image Enhancement Lab",
+  "description": "A professional tool for image quality enhancement using OpenCV techniques including contrast, brightness, and histogram equalization.",
+  "requestFramePermissions": []
+}
